@@ -1,14 +1,12 @@
 import express from 'express'
 import ConnDB from './config/db.js'
 import "dotenv/config"
-import router from './routes/authRoute.js'
+import router from './routes/index.js'
+import cors from "cors"
 const app=express()
 app.use(express.json())
-app.use('/api/auth',router)
-
-app.get('/',(req,res)=>{
-    res.send("Hello Server")
-})
+app.use(cors())
+app.use('/api',router)
 
 const StartServer =async()=>{
     await ConnDB();

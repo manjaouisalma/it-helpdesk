@@ -70,7 +70,12 @@ export const login=async(req,res)=>{
         )
         res.status(200).json({
             message:"User connecte avec succes",
-            token
+            token,
+            user:{
+                id:emailExiste._id,
+                email:emailExiste.email,
+                role:emailExiste.role
+            }
         })
     }catch(error){
         res.status(500).json({
