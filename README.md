@@ -1,6 +1,6 @@
 # 🎫 IT Helpdesk
 
-Application web de gestion de tickets de support informatique, avec un système de rôles (utilisateur, agent, administrateur) 
+Application web de gestion de tickets de support informatique, avec un système de rôles (utilisateur, agent, administrateur).
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
@@ -52,30 +52,29 @@ IT Helpdesk permet aux utilisateurs de signaler leurs problèmes informatiques s
 ### Espace administrateur
 ![Dashboard Admin](docs/screenshots/admin.png)
 
-### Liste des tickets
+### Tickets (administrateur)
 ![Tickets](docs/screenshots/tickets.png)
 
-### Gestion des Agents
+### Gestion des agents
 ![Agents](docs/screenshots/agents.png)
 
 ### Espace agent
 ![Dashboard agent](docs/screenshots/agent-dashboard.png)
 
-### Liste des tickets
-![Tickets](docs/screenshots/tickets-agent.png)
+### Tickets (agent)
+![Tickets agent](docs/screenshots/tickets-agent.png)
 
 ### Interventions
 ![Interventions](docs/screenshots/interventions.png)
 
-### Espace User
+### Espace utilisateur
 ![Dashboard user](docs/screenshots/dashboard-user.png)
 
-### Liste des tickets
-![Tickets](docs/screenshots/ticket-user.png)
+### Mes tickets (utilisateur)
+![Tickets user](docs/screenshots/ticket-user.png)
 
-### Gestion des Agents
-![Create Tickets](docs/screenshots/create-ticket.png)
-
+### Création d'un ticket
+![Création de ticket](docs/screenshots/create-ticket.png)
 
 ## 📁 Structure du projet
 
@@ -113,7 +112,7 @@ npm install
 Créer un fichier `.env` dans `server/` :
 
 ```env
-PORT=4000
+PORT=5000
 MONGO_URI=votre_url_mongodb
 JWT_SECRET=votre_secret_jwt
 ```
@@ -131,6 +130,18 @@ npm run dev
 ```
 
 L'application est accessible sur `http://localhost:5173`.
+
+## 🔑 Comptes de démonstration
+
+Pour tester l'application selon chaque rôle :
+
+| Rôle | Email | Mot de passe |
+|------|-------|--------------|
+| 👤 Administrateur | admin@gmail.com | admin123 |
+| 🛠️ Agent | agent@gmail.com | agent123 |
+| 👤 Utilisateur | user@gmail.com | user1234 |
+
+> ⚠️ Ces comptes sont créés uniquement à des fins de démonstration.
 
 ## 👩‍💻 Auteure
 
