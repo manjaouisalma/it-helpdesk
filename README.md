@@ -1,4 +1,4 @@
-# 🎫 IT Helpdesk
+# IT Helpdesk
 
 Application web de gestion de tickets de support informatique, avec un système de rôles (utilisateur, agent, administrateur).
 
@@ -46,35 +46,32 @@ IT Helpdesk permet aux utilisateurs de signaler leurs problèmes informatiques s
 
 ## 📸 Aperçu
 
-### Connexion
-![Connexion](docs/screenshots/login.png)
-
-### Espace administrateur
-![Dashboard Admin](docs/screenshots/admin.png)
-
-### Tickets (administrateur)
-![Tickets](docs/screenshots/tickets.png)
-
-### Gestion des agents
-![Agents](docs/screenshots/agents.png)
-
-### Espace agent
-![Dashboard agent](docs/screenshots/agent-dashboard.png)
-
-### Tickets (agent)
-![Tickets agent](docs/screenshots/tickets-agent.png)
-
-### Interventions
-![Interventions](docs/screenshots/interventions.png)
-
-### Espace utilisateur
-![Dashboard user](docs/screenshots/dashboard-user.png)
-
-### Mes tickets (utilisateur)
-![Tickets user](docs/screenshots/ticket-user.png)
-
-### Création d'un ticket
-![Création de ticket](docs/screenshots/create-ticket.png)
+<table>
+  <tr>
+    <td align="center"><b>Connexion</b><br><img src="docs/screenshots/login.png" width="100%"></td>
+    <td align="center"><b>Création de compte</b><br><img src="docs/screenshots/register.png" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Espace administrateur</b><br><img src="docs/screenshots/admin.png" width="100%"></td>
+    <td align="center"><b>Tickets (administrateur)</b><br><img src="docs/screenshots/tickets.png" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Gestion des agents</b><br><img src="docs/screenshots/agents.png" width="100%"></td>
+    <td align="center"><b>Espace agent</b><br><img src="docs/screenshots/agent-dashboard.png" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tickets (agent)</b><br><img src="docs/screenshots/tickets-agent.png" width="100%"></td>
+    <td align="center"><b>Interventions</b><br><img src="docs/screenshots/interventions.png" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Espace utilisateur</b><br><img src="docs/screenshots/dashboard-user.png" width="100%"></td>
+    <td align="center"><b>Mes tickets (utilisateur)</b><br><img src="docs/screenshots/ticket-user.png" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Création d'un ticket</b><br><img src="docs/screenshots/create-ticket.png" width="100%"></td>
+    <td></td>
+  </tr>
+</table>
 
 ## 📁 Structure du projet
 
@@ -141,7 +138,6 @@ Pour tester l'application selon chaque rôle :
 | 🛠️ Agent | agent@gmail.com | agent123 |
 | 👤 Utilisateur | user@gmail.com | user1234 |
 
-> ⚠️ Ces comptes sont créés uniquement à des fins de démonstration.
 
 ## 👩‍💻 Auteure
 
